@@ -1,0 +1,3 @@
+/run/media/atp/Ventoy/homework/编译原理/code/lab2/build/CMakeFiles/compiler.dir
+/run/media/atp/Ventoy/homework/编译原理/code/lab2/build/CMakeFiles/edit_cache.dir
+/run/media/atp/Ventoy/homework/编译原理/code/lab2/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/build",
+  "command": "/run/current-system/sw/bin/g++ -I/run/media/atp/Ventoy/homework/编译原理/code/lab2/src -g -g -std=c++17 -O2 -o CMakeFiles/compiler.dir/src/main.cpp.o -c /run/media/atp/Ventoy/homework/编译原理/code/lab2/src/main.cpp",
+  "file": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/src/main.cpp",
+  "output": "CMakeFiles/compiler.dir/src/main.cpp.o"
+},
+{
+  "directory": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/build",
+  "command": "/run/current-system/sw/bin/g++ -I/run/media/atp/Ventoy/homework/编译原理/code/lab2/src -g -g -std=c++17 -O2 -o CMakeFiles/compiler.dir/src/parser/SyntaxAnalyse.cpp.o -c /run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/SyntaxAnalyse.cpp",
+  "file": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/SyntaxAnalyse.cpp",
+  "output": "CMakeFiles/compiler.dir/src/parser/SyntaxAnalyse.cpp.o"
+},
+{
+  "directory": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/build",
+  "command": "/run/current-system/sw/bin/g++ -I/run/media/atp/Ventoy/homework/编译原理/code/lab2/src -g -g -std=c++17 -O2 -o CMakeFiles/compiler.dir/src/parser/SyntaxTree.cpp.o -c /run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/SyntaxTree.cpp",
+  "file": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/SyntaxTree.cpp",
+  "output": "CMakeFiles/compiler.dir/src/parser/SyntaxTree.cpp.o"
+},
+{
+  "directory": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/build",
+  "command": "/run/current-system/sw/bin/g++ -I/run/media/atp/Ventoy/homework/编译原理/code/lab2/src -g -g -std=c++17 -O2 -o CMakeFiles/compiler.dir/src/parser/lexer.cpp.o -c /run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/lexer.cpp",
+  "file": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/lexer.cpp",
+  "output": "CMakeFiles/compiler.dir/src/parser/lexer.cpp.o"
+},
+{
+  "directory": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/build",
+  "command": "/run/current-system/sw/bin/g++ -I/run/media/atp/Ventoy/homework/编译原理/code/lab2/src -g -g -std=c++17 -O2 -o CMakeFiles/compiler.dir/src/parser/parser.cpp.o -c /run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/parser.cpp",
+  "file": "/run/media/atp/Ventoy/homework/编译原理/code/lab2/src/parser/parser.cpp",
+  "output": "CMakeFiles/compiler.dir/src/parser/parser.cpp.o"
+}
+]
